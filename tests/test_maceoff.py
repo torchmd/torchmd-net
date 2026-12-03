@@ -83,7 +83,9 @@ def test_maceoff_reference_energy_lifecycle(maceoff_root, max_z):
         pytest.fail("Reopening MACEOFF reprocessed its cached molecular data")
 
 
-def test_maceoff_delta_training_and_checkpoint(maceoff_root, tmp_path):
+def test_maceoff_delta_training_and_checkpoint(maceoff_root, tmp_path, request):
+    previous_threads = torch.get_num_threads()
+    request.addfinalizer(lambda: torch.set_num_threads(previous_threads))
     torch.set_num_threads(1)
     args = vars(get_argparse().parse_args([]))
     recipe = Path(__file__).parents[1] / "examples" / "TensorNet-MACEOFF.yaml"
