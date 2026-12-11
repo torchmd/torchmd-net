@@ -4,6 +4,9 @@
 
 # TorchMD-NET
 
+> [!IMPORTANT]
+> Development has moved to the new [Acellera/tensornet](https://github.com/Acellera/tensornet) repository. This repository is no longer actively developed.
+
 TorchMD-NET provides state-of-the-art neural networks potentials (NNPs) and a mechanism to train them. It offers efficient and fast implementations if several NNPs and it is integrated in GPU-accelerated molecular dynamics code like [ACEMD](https://www.acellera.com/products/molecular-dynamics-software-gpu-acemd/), [OpenMM](https://www.openmm.org) and [TorchMD](https://github.com/torchmd/torchmd). TorchMD-NET exposes its NNPs as [PyTorch](https://pytorch.org) modules.
 
 
