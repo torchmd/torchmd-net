@@ -13,7 +13,7 @@ classifiers = [
 dependencies = [
   "h5py",
   # "nnpops",
-  "torch",
+  "torch<2.16",
   "torch_geometric",
   "lightning",
   "tqdm",
